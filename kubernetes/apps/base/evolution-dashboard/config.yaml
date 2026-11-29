@@ -58,7 +58,7 @@ services:
   - { name: Grafana, subtitle: Dashboards, url: "https://grafana.internal.gogov.dev", icon: grafana }
   - { name: nfty, subtitle: Alerts, url: "https://ntfy.gogov.dev/", icon: grafana }
   - { name: Headlamp, subtitle: Kubernetes, url: "https://headlamp.internal.gogov.dev/c/main/", icon: grafana }
-  - { name: Traefik, subtitle: Networking, url: "https://traefik.internal.gogov.dev/dashboard/"", icon: grafana }
+  - { name: Traefik, subtitle: Networking, url: "https://traefik.internal.gogov.dev/dashboard/", icon: grafana }
 - name: Apps
   icon: play
   services:
