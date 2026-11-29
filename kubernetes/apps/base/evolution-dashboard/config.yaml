@@ -9,7 +9,7 @@ cluster:
 
 prometheus:
   enabled: true
-  url: "http://127.0.0.1:9090"
+  url: "http://prometheus-stack-kube-prom-prometheus.monitoring.svc.cluster.local:9090"
   auth_header: "Authorization"
   timeout: "8s"
   insecure_skip_verify: false
