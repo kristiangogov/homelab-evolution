@@ -9,7 +9,7 @@ cluster:
 
 prometheus:
   enabled: true
-  url: "http://prometheus-stack-kube-prom-prometheus.monitoring.svc.cluster.local:9090"
+  url: "http://127.0.0.1:9090"
   auth_header: "Authorization"
   timeout: "8s"
   insecure_skip_verify: false
@@ -48,14 +48,18 @@ services:
 - name: Infrastructure
   icon: server
   services:
-  - { name: Proxmox, subtitle: Hypervisor cluster, url: "https://proxmox.home.lan:8006", icon: proxmox }
-  - { name: TrueNAS, subtitle: Storage & shares, url: "https://nas.home.lan", icon: truenas }
+  - { name: ThinkCentre, subtitle: Proxmox, url: "https://192.168.0.251:8006/", icon: proxmox }
+  - { name: ThinkCentre2, subtitle: Proxmox, url: "https://192.168.0.252:8006/", icon: proxmox }
+  - { name: EliteDesk, subtitle: Proxmox, url: "https://192.168.0.250:8006/", icon: proxmox }
+  - { name: TrueNAS, subtitle: Storage, url: "https://truenas", icon: truenas }
 - name: Monitoring
   icon: chart
   services:
-  - { name: Grafana, subtitle: Dashboards & alerts, url: "https://grafana.internal.gogov.dev", icon: grafana }
+  - { name: Grafana, subtitle: Dashboards, url: "https://grafana.internal.gogov.dev", icon: grafana }
+  - { name: nfty, subtitle: Alerts, url: "https://ntfy.gogov.dev/", icon: grafana }
+  - { name: Headlamp, subtitle: Kubernetes, url: "https://headlamp.internal.gogov.dev/c/main/", icon: grafana }
+  - { name: Traefik, subtitle: Networking, url: "https://traefik.internal.gogov.dev/dashboard/"", icon: grafana }
 - name: Apps
   icon: play
   services:
-  - { name: Jellyfin, subtitle: Movies & TV, url: "https://jellyfin.internal.gogov.dev", icon: jellyfin }
   - { name: Docmost, subtitle: Docs, url: "https://docmost.gogov.dev", icon: shield }
