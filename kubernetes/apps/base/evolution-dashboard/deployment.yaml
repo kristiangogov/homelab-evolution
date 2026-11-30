@@ -29,6 +29,7 @@ spec:
       containers:
       - name: dashboard
         image: ghcr.io/kristiangogov/evolution-dashboard:latest
+        imagePullPolicy: Always
         ports:
         - name: http
           containerPort: 8080
