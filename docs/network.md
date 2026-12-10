@@ -1,4 +1,4 @@
-# Homelab diagrams
+# Network
 
 ## 1. Physical
 
