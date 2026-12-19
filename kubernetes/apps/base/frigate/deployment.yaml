@@ -13,7 +13,7 @@ spec:
       containers:
       - name: frigate
         image: ghcr.io/blakeblackshear/frigate:0.18.3
-        imagePullPolicy: Always
+        imagePullPolicy: IfNotPresent
         securityContext: { privileged: true }
         env:
         - { name: TZ, value: Europe/Sofia }
