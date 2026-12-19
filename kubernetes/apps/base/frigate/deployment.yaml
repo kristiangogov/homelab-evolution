@@ -38,7 +38,7 @@ spec:
       - name: config
         persistentVolumeClaim: { claimName: frigate-config }
       - name: media
-        hostPath: { path: /mnt/frigate-storage, type: Directory }
+        hostPath: { path: /mnt/frigate-storage, type: DirectoryOrCreate }
       - name: cfg
         configMap: { name: frigate-config }
       - name: dri
