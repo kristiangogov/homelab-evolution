@@ -17,7 +17,6 @@ spec:
         securityContext: { privileged: true }
         env:
         - { name: TZ, value: Europe/Sofia }
-        - { name: CONFIG_FILE, value: /config/config.yaml }
         envFrom: [ { secretRef: { name: frigate-env } } ]
         ports: [ { name: https, containerPort: 8971 } ]
         startupProbe:
@@ -30,7 +29,7 @@ spec:
           failureThreshold: 4
         volumeMounts:
         - { name: config, mountPath: /config }
-        - { name: cfg, mountPath: /cfg, readOnly: true }
+        - { name: cfg, mountPath: /config/config.yaml, subPath: config.yaml, readOnly: true }
         - { name: media, mountPath: /media/frigate }
         - { name: dri, mountPath: /dev/dri }
         - { name: shm, mountPath: /dev/shm }
