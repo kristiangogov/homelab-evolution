@@ -12,22 +12,22 @@ detectors:
 record:
   enabled: true
   continuous:
-    days: 0
+    days: 0 # no 24/7 recording
   motion:
-    days: 0
+    days: 3 # old retain.days: 3 + mode: motion
   alerts:
     retain:
-      days: 2
+      days: 14
       mode: active_objects
   detections:
     retain:
-      days: 1
+      days: 14
       mode: active_objects
 
 snapshots:
   enabled: true
   retain:
-    default: 7
+    default: 14
 
 detect:
   enabled: true
